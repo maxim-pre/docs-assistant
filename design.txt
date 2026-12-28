@@ -1,0 +1,14 @@
+
+1. preparing the docs
+
+Download docs → split into chunks → create embeddings → store in Postgres
+
+2. answering a question
+
+Question → FastAPI → find the best sections → send them with the question to Azure OpenAI → answer + links
+
+
+
+LIST OF DOCS 
+
+FastAPI, Pydantic, MCP, LangChain, LangGraph, Docker, Azure App Service, Azure Static Web Apps, Azure Container Registry, Azure OpenAI
