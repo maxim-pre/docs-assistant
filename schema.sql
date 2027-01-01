@@ -1,0 +1,8 @@
+CREATE TABLE chunks (
+    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY, 
+    product TEXT NOT NULL, 
+    title TEXT NOT NULL, 
+    url TEXT NOT NULL, 
+    text TEXT NOT NULL, 
+    embedding VECTOR(1536) NOT NULL
+)
